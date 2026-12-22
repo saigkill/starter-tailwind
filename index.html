@@ -57,6 +57,37 @@
          is the first section where the phone and the desktop layouts genuinely
          differ. -->
 
+        <section class="flex flex-col md:flex-row md:items-center gap-4" id="we-help-you">
+               <div class="md:flex-1 p-1">
+                     <img src="images/CR7.png" alt="A beautiful house with a garden" class="w-full h-auto rounded-lg shadow-md" />        
+                </div>
+               <div class="md:flex-1 p-1">
+                <h2 class="text-2xl font-bold mb-4 text-center">We help you find your dream home</h2>
+                <p class="mb-4 text-center">From cozy cottages to luxury estates, our dedicated team guides yout through every step of the journes, ensuring your dream home becomes a reality. </p>
+                
+                <!-- Es folgen Key-Facts zur Vermietung, 3 Fakten, alle nebeneinander dargestellt
+                semantisches html verlangt zuerst die Definition des Begriffs (<dt>) und dann die Beschreibung (<dd>).
+                    die Darstellung auf unserer website soll allerdings andersherum sein, das wird mit css (Flex-col-reserve) gelöst
+                              -->
+
+                <dl class="grid grid-cols-3 gap-4">
+                    <div class="text-center flex flex-col-reverse justify-end">
+                        <dt>Houses available</dt>
+                        <dd class="text-xl font-semibold">500+</dd>                        
+                    </div>
+                    <div class="text-center flex flex-col-reverse justify-end">
+                        <dt>Houses sold</dt>
+                        <dd class="text-xl font-semibold">300+</dd>                        
+                    </div>
+                    <div class="text-center flex flex-col-reverse justify-end">
+                        <dt>Trusted Agent</dt>
+                        <dd class="text-xl font-semibold">50+</dd>
+                        
+                    </div>
+               </dl>
+               </div>
+          </section>
+
     <!-- T4 — "Why choose us" feature cards.
          Four cards, each an icon, a short heading and a sentence. They are a
          set, and there is markup that says "these are a set". Watch your heading
