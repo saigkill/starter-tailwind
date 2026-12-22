@@ -16,6 +16,25 @@
 
 @import "tailwindcss";
 
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --color-cream: #fef7f2;
+  --color-sand: #ddc7ba;
+  --color-cocoa: #2c1b14;
+}
+
+@layer components {
+  .btn {
+    @apply inline-block rounded-md bg-cocoa px-6 py-2.5 text-sm font-semibold text-white
+           hover:bg-cocoa/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cocoa;
+  }
+
+  .field {
+    @apply w-full rounded-md bg-cream px-3 py-2.5 text-sm font-medium
+           focus-visible:outline-2 focus-visible:outline-cocoa;
+  }
+}
+
 /*
   The second job: anything utilities cannot say.
 
