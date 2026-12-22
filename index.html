@@ -195,13 +195,15 @@
          point of FR004. The carousel dots in the design can stay as plain
          markup — nothing has to move. -->
 
-      <section class="px-4 py-8 bg-[#FEF7F2]">
+      <section class="px-4 py-4 bg-[#FEF7F2]">
           
-          <h2 class="text-2xl font-sans text-center">What Do People Say About Dwello</h2>
+          <h2 class="text-2xl font-sans text-center py-8">What People Say <br>About Dwello</h2>
           
-          <figure class="bg-[#DDC7BB] rounded-2xl shadow">
-               <img src="assets/sarah-nguyen.jpg" alt="Sarah Nguyen"/>
-               <figcaption>Sarah Nguyen<br>San Francisco</figcaption>
+          <div class="md:grid md:grid-cols-3 max-w-6xl gap-10 mx-auto">
+          <figure class="bg-[#DDC7BB] rounded-2xl shadow overflow-hidden">
+               <img src="assets/sarah-bedroom.jpg" alt="Sarah House"/>
+               <figcaption class="flex items-center gap-1"><img src="assets/sarah-nguyen.jpg" alt="Sarah Nguyen" 
+                    class="rounded-full w-14.5 h-14.5"/>Sarah Nguyen<br>San Francisco</figcaption>
                <blockquote>
                <p>
                Dwello truly cares about their clients. They listened to my needs and the preferences 
@@ -211,9 +213,9 @@
                </blockquote>
           </figure>
           
-          <figure>
-               <img src="assets/michael-rodriguez.jpg" alt="Michael Rodriguez"/>
-               <figcaption>Michael Rodriguez<br>San Diego</figcaption>
+          <figure class="bg-[#DDC7BB] rounded-2xl shadow overflow-hidden">
+               <img src="assets/michael-living-room.jpg" alt="Michael House"/>
+               <figcaption class="flex items-center gap-1"><img src="assets/michael-rodriguez.jpg" alt="Michael Rodriguez" class="rounded-full w-14.5 h-14.5"/>Michael Rodriguez<br>San Diego</figcaption>
                <blockquote>
                <p>
                I had a fantastic experience working with Dwello. Their expertise and personalized service exceeded 
@@ -222,9 +224,9 @@
                </blockquote>
           </figure>
 
-          <figure>
-               <img src="assets/emily-johnson.jpg" alt="Emily Johnson"/>
-               <figcaption>Emily Johnson<br>Los Angeles</figcaption>
+          <figure class="bg-[#DDC7BB] rounded-2xl shadow overflow-hidden">
+               <img src="assets/emily-bedroom.jpg" alt="Emily House"/>
+               <figcaption class="flex items-center gap-1"><img src="assets/emily-johnson.jpg" alt="Emily Johnson" class="rounded-full w-14.5 h-14.5" />Emily Johnson<br>Los Angeles</figcaption>
                <blockquote>
                <p>
                Dwello made my dream of owning a home a reality! Their team provided exceptional support
@@ -232,6 +234,7 @@
                </p>
                </blockquote>
           </figure>
+          </div>
       </section>   
 
     <!-- T7 — Get-help call to action, with its form.
