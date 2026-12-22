@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
 
-  <body>
+  <body class="bg-white font-sans text-cocoa antialiased">
     <!--
       This file is yours to type.
 
@@ -45,11 +45,100 @@
          than saying so in a class name. On a phone this has to survive without
          JavaScript. -->
 
+         <header class="relative bg-cream">                         
+          <div class="mx-auto flex max-w-6xl items-center gap-2 px-4 py-4 md:justify-between md:px-6">
+               <a href="/" class="mr-auto md:mr-0">
+                    <img src="./assets/Alexander-McQueen-logo.png" alt="Alexander McQueen Logo" width="96" height="28">
+               </a>
+               
+               <nav aria-label="Main" class="order-last w-full md:order-none md:w-auto">
+                    <ul class=" flex gap-6 text-sm font-semibold lg:gap-12">
+                         <li><a href="/" aria-current="page" class="hover:underline">Home</a></li>
+                         <li><a href="/services" class="hover:underline">Service</a></li>
+                         <li><a href="/agents" class="hover:underline">Agents</a></li>
+                         <li><a href="/contact" class="hover:underline">Contact</a></li>
+                    </ul>                              
+               </nav>
+
+               <ul class="flex items-center gap-5">
+                    <li>
+                         <a href="#property-search" class="block">
+                              <svg class="size-5" aria-hidden="true"><use href="./assets/icons.svg#search"/></svg>
+                              <span class="sr-only">Search properties</span>
+                         </a>
+                    </li>
+                    <li>
+                         <a href="/account" class="block">
+                              <svg class="size-5" aria-hidden="true"><use href="./assets/icons.svg#user"/></svg>
+                              <span class="sr-only"My Account></span>
+                         </a>
+                    </li>
+                    <li><a href="/signup" class="font-bold py-2 px-4 bg-black text-white rounded">Sign Up</a></li>
+               </ul>
+          </div>
+         </header>
+         <main>
     <!-- T2 — Hero and property search bar.
          The first screenful: the headline, the line of promise under it, the
          image, and the search controls. A page has one h1, and this is where it
          goes. The search controls are real form elements even though nothing is
          submitted anywhere yet — a label belongs to every one of them. -->
+          <section aria-labelledby="hero-title" class="bg-cream">
+      <div class="mx-auto grid max-w-6xl items-center gap-8 px-6 pt-10 pb-16 lg:grid-cols-[2fr_3fr]">
+        <div>
+          <h1 id="hero-title" class="text-4xl font-extrabold leading-tight sm:text-6xl">
+            Find Your <br>Dream Home
+          </h1>
+          <p class="mt-6 max-w-sm text-sm font-bold leading-relaxed mb-5">
+            Explore our curated selection of exquisite properties meticulously
+            tailored to your unique dream home vision
+          </p>
+          <a href="/signup" class="font-bold py-2 px-4 bg-black text-white rounded">Sign up</a>
+        </div>
+        <img src="./assets/eS1ob3VzZS5qcGc.png" width="900" height="620" fetchpriority="high"
+             alt="Modern three-storey house with glass balconies and a terrace"
+             class="h-auto w-full">
+      </div>
+    </section>
+
+    <search id="property-search" class="relative mx-auto -mt-12 block w-[90%] max-w-5xl">
+      <form action="/properties" method="get"
+            class="grid gap-4 rounded-xl bg-zinc-400 p-4 shadow-lg sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1fr_auto] lg:p-7">
+        <h2 class="sr-only">Search properties</h2>
+
+        <p>
+          <label for="location" class="sr-only">Location</label>
+          <input id="location" name="location" list="locations" placeholder="Location"
+                 class="field placeholder:text-cocoa">
+          <datalist id="locations">
+            <option value="San Francisco, California"></option>
+            <option value="Beverly Hills, California"></option>
+            <option value="Palo Alto, California"></option>
+          </datalist>
+        </p>
+
+        <p>
+          <label for="type" class="sr-only">Property type</label>
+          <select id="type" name="type" class="field">
+            <option value="">Type</option>
+            <option value="house">House</option>
+            <option value="apartment">Apartment</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="price" class="sr-only">Price range</label>
+          <select id="price" name="price" class="field">
+            <option value="">Price Range</option>
+            <option value="0-1000000">Up to $1M</option>
+            <option value="1000000-3000000">$1M – $3M</option>
+            <option value="3000000-">Over $3M</option>
+          </select>
+        </p>
+
+        <button type="submit" class="btn">Search</button>
+      </form>
+    </search>
 
     <!-- T3 — "We help you find" section, with the stats row.
          An image beside a block of text, and three numbers with captions. Ask
@@ -123,5 +212,6 @@
          The logo, the columns of links, whatever legal text you decide belongs.
          Footers are where heading levels and list markup quietly go wrong,
          because it looks like decoration and is not. -->
+     </main>
   </body>
 </html>
