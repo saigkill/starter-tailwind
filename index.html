@@ -147,11 +147,11 @@
          differ. -->
 
         <section class="flex flex-col md:flex-row md:items-center gap-4" id="we-help-you">
-               <div class="md:flex-1 p-1">
+               <div class="md:flex-1 p-4">
                      <img src="assets/CR7.png" alt="A beautiful house with a garden" class="w-full h-auto rounded-lg shadow-md" />        
                 </div>
-               <div class="md:flex-1 p-1">
-                <h2 class="text-2xl font-bold mb-4 text-center">We help you find your dream home</h2>
+               <div class="md:flex-1 p-4">
+                <h2 class="text-2xl font-bold mb-4 text-center">We help you find <br> your dream home</h2>
                 <p class="mb-4 text-center">From cozy cottages to luxury estates, our dedicated team guides yout through every step of the journes, ensuring your dream home becomes a reality. </p>
                 
                 <!-- Es folgen Key-Facts zur Vermietung, 3 Fakten, alle nebeneinander dargestellt
@@ -214,6 +214,60 @@
          different content, so whatever you get right once you get right three
          times — and whatever you get wrong, likewise. Every image needs alt
          text that says something. -->
+
+    <!-- T5++ — Popular residences: the property cards.
+         Three cards, each with a photo, a location, the beds-and-baths details
+         and a price. Next to the location is an icon of the world. 
+         Next line ist for the count of beds and bath.
+         next line is an button 'sign up' with a link to the sign up page, and the price is on the right side of the button.
+         This is the section where the same markup repeats with
+         different content, so whatever you get right once you get right three
+         times — and whatever you get wrong, likewise. Every image needs alt
+         text that says something. -->
+
+     <section id="popular-residences" class="p-8">
+          <h2 class="text-2xl font-bold text-center mb-6">Popular Residences</h2>
+          <ul class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+               <li class="bg-[#DDC7BB] rounded-lg p-4 shadow">
+                    <img src="assets/house1.jpg" alt="Modern house with a pool and garden" class="w-full h-auto rounded-lg mb-2">
+                    <div class="flex items-center ">
+                         <img src="assets/globe.svg" alt="" class="mr-2">
+                         <h3 class="text-lg font-semibold">San Francisco, California</h3>                         
+                    </div>
+                    <p>3 Beds • 2 Baths</p>
+                    <div class="flex items-center justify-between mt-2">
+                         <a href="/signup" class="font-bold py-2 px-4 bg-black text-white rounded">Sign Up</a>
+                         <span>$1,200,000</span>
+                    </div>
+               </li>
+
+               <li class="bg-[#DDC7BB] rounded-lg p-4 shadow">
+                    <img src="assets/house2.jpg" alt="Luxury villa with a terrace and sea view" class="w-full h-auto rounded-lg mb-2">
+                    <div class="flex mb-1">
+                         <img src="assets/globe.svg" alt="" class="mr-2">
+                         <h3 class="text-lg font-semibold">Beverly Hills, California</h3>
+                    </div>
+                    <p>5 Beds • 4 Baths</p>
+                    <div class="flex items-center justify-between mt-2">
+                         <a href="/signup" class="font-bold py-2 px-4 bg-black text-white rounded">Sign Up</a>
+                         <span>$3,500,000</span>
+                    </div>
+               </li>
+               <li class="bg-[#DDC7BB] rounded-lg p-4 shadow">
+                    <img src="assets/house3.jpg" alt="Cozy cottage with a garden and white picket fence" class="w-full h-auto rounded-lg mb-2">
+                    <div class="flex items-center mb-1">
+                         <img src="assets/globe.svg" alt="" class="mr-2">
+                         <h3 class="text-lg font-semibold">Palo Alto, California</h3>
+                    </div>
+                    <p>4 Beds • 3 Baths</p>
+                    <div class="flex items-center justify-between mt-2">
+                         <a href="/signup" class="font-bold py-2 px-4 bg-black text-white rounded">Sign Up</a>
+                         <span>$2,000,000</span>
+                    </div>
+               </li>
+          </ul>
+     </section>
+
 
     <!-- T6 — Testimonials.
      Three quotes, each with a name and a face. There is an element for a
