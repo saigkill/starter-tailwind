@@ -275,43 +275,74 @@
          point of FR004. The carousel dots in the design can stay as plain
          markup — nothing has to move. -->
 
-      <section class="px-4 py-8 bg-[#FEF7F2]">
+      <section class="px-4 py-4 bg-[#FEF7F2]">
           
-          <h2 class="text-2xl font-sans text-center">What Do People Say About Dwello</h2>
+          <h2 class="text-2xl font-sans text-center py-8">What People Say <br>About Dwello</h2>
           
-          <figure class="bg-[#DDC7BB] rounded-2xl shadow">
-               <img src="assets/sarah-nguyen.jpg" alt="Sarah Nguyen"/>
-               <figcaption>Sarah Nguyen<br>San Francisco</figcaption>
-               <blockquote>
-               <p>
+          <div class="grid md:grid-cols-3 max-w-6xl gap-10 mx-auto">
+          
+               <figure class="bg-[#DDC7BB] rounded-2xl shadow overflow-hidden flex flex-col">
+               <img src="assets/sarah-bedroom.jpg" alt="Sarah House"/>
+               <blockquote class="order-3">
+               <p class="px-4 py-4 text-xs text-left">
                Dwello truly cares about their clients. They listened to my needs and the preferences 
                and helped me find the perfect home in the Bay Area. Their professionalism and attention 
                to detail are unmatched.
                </p>
                </blockquote>
+               <figcaption class="flex items-center gap-1 px-4 py-1 order-2"><img src="assets/sarah-nguyen.jpg" alt="Sarah Nguyen" 
+                    class="rounded-full w-14.5 h-14.5"/>
+                    <div class="text-sm">
+                         Sarah Nguyen<br>San Francisco
+                    </div>
+                    <div class="h-[20px] w-[34px] bg-white text-xs rounded flex items-center gap-1 ml-auto shrink-0">
+                         ★ 5.0
+                    </div>
+               </figcaption>
           </figure>
           
-          <figure>
-               <img src="assets/michael-rodriguez.jpg" alt="Michael Rodriguez"/>
-               <figcaption>Michael Rodriguez<br>San Diego</figcaption>
-               <blockquote>
-               <p>
+          <figure class="bg-[#DDC7BB] rounded-2xl shadow overflow-hidden flex flex-col">
+               <img src="assets/michael-living-room.jpg" alt="Michael House"/>
+               <blockquote class="order-3">
+               <p class="px-4 py-4 text-xs text-left">
                I had a fantastic experience working with Dwello. Their expertise and personalized service exceeded 
                my expectations. I found my dream home quickly and smoothly. Highly Recommend!
                </p>
                </blockquote>
+               <figcaption class="flex items-center gap-1 px-4 py-1 order-2"><img src="assets/michael-rodriguez.jpg" alt="Michael Rodriguez" class="rounded-full w-14.5 h-14.5"/>
+                    <div class="text-sm">
+                         Michael Rodriguez<br>San Diego
+                    </div>
+                    <div class="h-[20px] w-[34px] bg-white text-xs rounded flex items-center gap-1 ml-auto shrink-0">
+                         ★ 4.5
+                    </div>
+                    </figcaption>
           </figure>
 
-          <figure>
-               <img src="assets/emily-johnson.jpg" alt="Emily Johnson"/>
-               <figcaption>Emily Johnson<br>Los Angeles</figcaption>
-               <blockquote>
-               <p>
+          <figure class="bg-[#DDC7BB] rounded-2xl shadow overflow-hidden flex flex-col">
+               <img src="assets/emily-bedroom.jpg" alt="Emily House"/>
+               <blockquote class="order-3">
+               <p class="px-4 py-4 text-xs text-left">
                Dwello made my dream of owning a home a reality! Their team provided exceptional support
                and guided me through every step of the process. I couldn't be happier with my new home. 
                </p>
                </blockquote>
+               <figcaption class="flex items-center gap-1 px-4 py-1 order-2"><img src="assets/emily-johnson.jpg" alt="Emily Johnson" class="rounded-full w-14.5 h-14.5" />
+                    <div class="text-sm">
+                         Emily Johnson<br>Los Angeles
+                    </div>
+                    <div class="h-[20px] w-[34px] bg-white text-xs rounded flex items-center gap-1 ml-auto shrink-0">
+                         ★ 5.0
+                    </div>
+                    </figcaption>
           </figure>
+          </div>
+          <div class="flex justify-center">
+
+               <img src="assets/pfeil-links.svg" alt="" width="50" height="50" class="px-2 py-6">
+               <img src="assets/pfeil-rechts.svg" alt="" width="50" height="50" class="px-2 py-6">
+
+          </div>
       </section>   
 
     <!-- T7 — Get-help call to action, with its form.
