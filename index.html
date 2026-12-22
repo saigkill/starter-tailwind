@@ -146,6 +146,37 @@
          is the first section where the phone and the desktop layouts genuinely
          differ. -->
 
+        <section class="flex flex-col md:flex-row md:items-center gap-4" id="we-help-you">
+               <div class="md:flex-1 p-1">
+                     <img src="assets/CR7.png" alt="A beautiful house with a garden" class="w-full h-auto rounded-lg shadow-md" />        
+                </div>
+               <div class="md:flex-1 p-1">
+                <h2 class="text-2xl font-bold mb-4 text-center">We help you find your dream home</h2>
+                <p class="mb-4 text-center">From cozy cottages to luxury estates, our dedicated team guides yout through every step of the journes, ensuring your dream home becomes a reality. </p>
+                
+                <!-- Es folgen Key-Facts zur Vermietung, 3 Fakten, alle nebeneinander dargestellt
+                semantisches html verlangt zuerst die Definition des Begriffs (<dt>) und dann die Beschreibung (<dd>).
+                    die Darstellung auf unserer website soll allerdings andersherum sein, das wird mit css (Flex-col-reserve) gelöst
+                              -->
+
+                <dl class="grid grid-cols-3 gap-4">
+                    <div class="text-center flex flex-col-reverse justify-end">
+                        <dt>Houses available</dt>
+                        <dd class="text-xl font-semibold">500+</dd>                        
+                    </div>
+                    <div class="text-center flex flex-col-reverse justify-end">
+                        <dt>Houses sold</dt>
+                        <dd class="text-xl font-semibold">300+</dd>                        
+                    </div>
+                    <div class="text-center flex flex-col-reverse justify-end">
+                        <dt>Trusted Agent</dt>
+                        <dd class="text-xl font-semibold">50+</dd>
+                        
+                    </div>
+               </dl>
+               </div>
+          </section>
+
     <!-- T4 — "Why choose us" feature cards.
          Four cards, each an icon, a short heading and a sentence. They are a
          set, and there is markup that says "these are a set". Watch your heading
@@ -159,10 +190,49 @@
          text that says something. -->
 
     <!-- T6 — Testimonials.
-         Three quotes, each with a name and a face. There is an element for a
+     Three quotes, each with a name and a face. There is an element for a
          quotation and an element for saying who said it; using them is the
          point of FR004. The carousel dots in the design can stay as plain
          markup — nothing has to move. -->
+
+      <section class="px-4 py-8 bg-[#FEF7F2]">
+          
+          <h2 class="text-2xl font-sans text-center">What Do People Say About Dwello</h2>
+          
+          <figure class="bg-[#DDC7BB] rounded-2xl shadow">
+               <img src="assets/sarah-nguyen.jpg" alt="Sarah Nguyen"/>
+               <figcaption>Sarah Nguyen<br>San Francisco</figcaption>
+               <blockquote>
+               <p>
+               Dwello truly cares about their clients. They listened to my needs and the preferences 
+               and helped me find the perfect home in the Bay Area. Their professionalism and attention 
+               to detail are unmatched.
+               </p>
+               </blockquote>
+          </figure>
+          
+          <figure>
+               <img src="assets/michael-rodriguez.jpg" alt="Michael Rodriguez"/>
+               <figcaption>Michael Rodriguez<br>San Diego</figcaption>
+               <blockquote>
+               <p>
+               I had a fantastic experience working with Dwello. Their expertise and personalized service exceeded 
+               my expectations. I found my dream home quickly and smoothly. Highly Recommend!
+               </p>
+               </blockquote>
+          </figure>
+
+          <figure>
+               <img src="assets/emily-johnson.jpg" alt="Emily Johnson"/>
+               <figcaption>Emily Johnson<br>Los Angeles</figcaption>
+               <blockquote>
+               <p>
+               Dwello made my dream of owning a home a reality! Their team provided exceptional support
+               and guided me through every step of the process. I couldn't be happier with my new home. 
+               </p>
+               </blockquote>
+          </figure>
+      </section>   
 
     <!-- T7 — Get-help call to action, with its form.
          A heading, a line of copy, an input and a button. It is a form: it needs
