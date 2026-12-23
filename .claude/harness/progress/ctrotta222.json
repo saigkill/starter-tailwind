@@ -1,0 +1,29 @@
+{
+  "student": "ctrotta222",
+  "unlocks": [
+    {
+      "task": "T6",
+      "at": "2026-12-23T06:44:13.990Z",
+      "route": "written",
+      "branch": "develop",
+      "commits": [
+        "7ce324f47be4403c82e5d1e55680fc0d4208e0f4",
+        "c9f0c5c3d80316040ddba688479d08bb80672db5",
+        "3e05e80c1351d61b17982ec9ecab9f89a9eb0021",
+        "0c222c6cb9557adc883b1800e54d701262d3f35b",
+        "65306122b12461c69bb53e3959cf7ad11f16a682",
+        "d22fb5a9da6f04173aaf4b0e550e8ee5001a9cf7",
+        "09ec601c9107917b21832247467ffb961a3c5fa5",
+        "92d1752e08e2c07f4cacfd3592c8390aa5b8a849",
+        "ff28c61ba31a7680a540eeaefe5762605f0ce2e9",
+        "dce03ad431d5feb378d337534853a1c0be0f9b4c",
+        "83505bae72c913cdfc1f076511a45be772c3cfeb",
+        "84d72605d208b869aa1b020e66d730c4a684853d",
+        "22df64a466371ca3bc2ccea772bba455beca54bf",
+        "ee152bd090e229391586b305219ac7f0fd663c96",
+        "34400840149a7b1df0f99444661a4e8def2d0973",
+        "caf94589e9ec201e341517421edd566b62d26e16"
+      ]
+    }
+  ]
+}
